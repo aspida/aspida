@@ -151,7 +151,7 @@ type AspidaMethodParamsReq = AspidaMethodParamsReqOthers | AspidaMethodParamsReq
 
 type AspidaMethodParamsOthers = {
   status?: number;
-  query?: Record<string, any>;
+  query?: Record<string, any> | undefined;
   resHeaders?: Record<string, string | undefined>;
   resBody?: any;
 };
