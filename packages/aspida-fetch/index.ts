@@ -15,6 +15,7 @@ export type FetchConfig = RequestInit & {
 };
 
 export class HTTPError extends Error {
+  public override readonly name = 'HTTPError';
   constructor(public response: Response) {
     super(`HTTP Error: ${response.status} ${response.statusText}`);
     Object.setPrototypeOf(this, new.target.prototype);
